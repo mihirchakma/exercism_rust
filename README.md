@@ -1,2 +1,3 @@
-# exercism_rust
-99 coding exercises for Rust on Exercism
+# Exercism - Rust Exercises
+
+99 coding exercises for Rust on Exercism.
